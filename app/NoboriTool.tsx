@@ -2982,6 +2982,8 @@ function MapPickScene({ state }: { state: NoboriState }) {
                 className={`map-card ${
                   selected
                     ? `status-${map.status} winner-${map.winner} ${
+                        map.status === "played" || winnerTeam ? "is-completed" : ""
+                      } ${
                         mapImage ? "has-map-image" : ""
                       }`
                     : "is-unselected"
