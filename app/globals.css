@@ -1920,7 +1920,8 @@ code {
   transform: translateY(3%);
 }
 
-.roster-panel .player-card.hero-crop-mauga .player-photo img {
+.roster-panel .player-card.hero-crop-mauga .player-photo img,
+.roster-panel .player-card.hero-crop-hudson .player-photo img {
   max-width: none;
 }
 
@@ -2121,6 +2122,10 @@ code {
   transform:
     translate(var(--hero-offset-x), calc(var(--hero-offset-y) + 10%))
     scale(var(--hero-scale));
+}
+
+.ban-hero-fullbody.hero-crop-hudson {
+  max-width: none;
 }
 
 .ban-hero-fullbody.hero-crop-doctrine {

@@ -357,6 +357,7 @@ const heroRoleGroups: { role: HeroRole; heroes: Omit<HeroPreset, "imageUrl">[] }
       { name: "Freja", fileName: "freja_png.png" },
       { name: "Genji", fileName: "genji_png.png" },
       { name: "Hanzo", fileName: "hanzo_png.png" },
+      { name: "Hudson", fileName: "hudson_png.png" },
       { name: "Junkrat", fileName: "junkrat_png.png" },
       { name: "Mei", fileName: "mei_png.png" },
       { name: "Pharah", fileName: "pharah_png.png" },
@@ -445,6 +446,7 @@ function heroCropClass(heroName: string, imageUrl = "") {
 
   if (hero?.name === "Wrecking Ball") return "hero-crop-full";
   if (hero?.name === "Doctrine") return "hero-crop-upper hero-crop-doctrine";
+  if (hero?.name === "Hudson") return "hero-crop-upper hero-crop-hudson";
   return hero?.name === "Mauga"
     ? "hero-crop-upper hero-crop-mauga"
     : "hero-crop-upper";
